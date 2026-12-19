@@ -5,6 +5,11 @@
 # Empty context = ordinary label; @plural = one|few|many forms with {n}.
 # Keep command IDs, keywords, technology/product names and user data unchanged.
 # External References palette (#525).
+	Check for updates when Atelier Blueprint starts	Перевіряти оновлення під час запуску Atelier Blueprint
+	Turned off, Atelier Blueprint never offers an update on its own; Help ▸ Check for Updates… still looks.	Коли вимкнено, Atelier Blueprint сам не пропонує оновлень; Довідка ▸ Перевірити оновлення… усе одно шукає їх.
+	Show a basic title bar for the window buttons above Atelier Blueprint's own. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	Показує простий заголовок із кнопками вікна над власним заголовком Atelier Blueprint. GNOME не малює заголовків для програм, тому цей не відповідає його темі.
+	AI apps reach the open Atelier Blueprint window once Atelier Gate › Settings › AI agents is available on this computer. Until then they work with Atelier Blueprint without a window.	Програми ШІ зможуть працювати з відкритим вікном Atelier Blueprint, щойно на цьому комп'ютері з'явиться Atelier Gate › Налаштування › Агенти ШІ. Доти вони працюють з Atelier Blueprint без вікна.
+	Not available yet: Atelier Blueprint doesn't keep this setting.	Поки недоступно: Atelier Blueprint не зберігає цей параметр.
 	Apply	Застосувати
 	Attach DWG...	Приєднати DWG...
 	Bind	Вбудувати
@@ -1356,6 +1361,7 @@
 	Justify	За шириною
 	Text color	Колір тексту
 	Click the ruler to add a tab stop, right-click to remove one	Натисніть на лінійку, щоб додати табуляцію; права кнопка видаляє її
+	Who Has	Хто відкрив креслення
 	3 Point	3 точки
 	New UCS	Нова СКК
 	Origin	Початок координат
@@ -1391,6 +1397,12 @@
 	Check for Updates…	Перевірити оновлення…
 	Atelier Blueprint is up to date.	Встановлено найновішу версію Atelier Blueprint.
 	Could not check for updates.	Не вдалося перевірити оновлення.
+	Edit Reference	Редагування посилання
+	Saving writes {file}	Збереження записує {file}
+	{n} in the working set	{n} у робочому наборі
+	Remove from Working Set	Вилучити з робочого набору
+	Save Changes	Зберегти зміни
+	Discard Changes	Скасувати зміни
 	Save changes to block "{name}"?	Зберегти зміни в блоці «{name}»?
 	Add a drawing file as a block library	Додати файл креслення як бібліотеку блоків
 	Add a folder of drawings or a drawing file to use its blocks.	Додайте теку з кресленнями або файл креслення, щоб використовувати його блоки.
@@ -1458,6 +1470,7 @@
 	ENTER	Клавіша Enter
 	Shortcut Menu: always enabled	Контекстне меню: завжди
 	Shortcut Menu: enabled when command options are present	Контекстне меню: коли команда має параметри
+	Use system title bar	Використовувати системний заголовок вікна
 
 # ArtCraft feature naming
 	Additional Tools	Додаткові інструменти
@@ -1650,3 +1663,7 @@
 	Alt prefix and suffix	Префікс і суфікс альтернативних одиниць
 	Alt zero suppression	Приховування нулів альтернативних одиниць
 	Tolerance zero suppression	Приховування нулів допусків
+	Edit Attributes	Редагування атрибутів
+	Block name:	Ім’я блока:
+	Tag: {tag}	Мітка: {tag}
+	Values typed at the command line work too	Значення, введені в командному рядку, теж приймаються

@@ -1253,6 +1253,7 @@
 	Search for pattern	Buscar patrón
 	Not a number or distance: {text}	No es un número ni una distancia: {text}
 	Query Texts	Consultar textos
+	Who Has	Quién lo tiene abierto
 	Analyze Shapes	Analizar formas
 	Check for Updates…	Buscar actualizaciones…
 	Atelier Blueprint is up to date.	Atelier Blueprint está actualizado.
@@ -1299,6 +1300,7 @@
 	Ctrl+Enter to apply	Ctrl+Enter to apply
 	Edit Text	Edit Text
 	The drawing changed. Close the window and open it again.	El dibujo cambió. Cierre la ventana y ábrala de nuevo.
+	Use system title bar	Usar la barra de título del sistema
 
 # ArtCraft feature naming
 	Additional Tools	Herramientas adicionales

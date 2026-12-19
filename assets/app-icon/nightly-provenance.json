@@ -1,0 +1,37 @@
+{
+  "schema": "craft-nightly-icon-provenance/v1",
+  "app": "cadcraft",
+  "channel": "nightly-v1",
+  "source": {
+    "master": "assets/app-icon/cadcraft.svg",
+    "sha256": "72bbbfe94cfb7085b92683c88f8a76c782993e9bf7ccf4e860d0bd7cc7928c54",
+    "note": "Atelier Blueprint's own icon (original work for Atelier). Upstream CADCraft's nightly icons were a recolour of upstream's icon and are not used here."
+  },
+  "transform": {
+    "summary": "The mark (set square, sun, ruler) is unchanged; only the background square's fill changes, from volcanic black to a night blue.",
+    "background": {
+      "from": "#141210",
+      "to": "#1c2b4a",
+      "rule": "In cadcraft.svg, the fill of the first <rect> (the background square) is replaced; every other element keeps its colour. Rendered with rsvg-convert, resized and packed with Pillow."
+    }
+  },
+  "outputs": {
+    "cadcraft-nightly.png": {
+      "description": "256 px PNG the Linux nightly tar carries as cadcraft-nightly.png",
+      "sha256": "04c303c6da8882e78f6948b8a1c6d86ab713eda9a4774f89dce70e7c1e73a5e4"
+    },
+    "cadcraft-nightly-1024.png": {
+      "description": "1024 px master (full bleed, like cadcraft-1024.png)",
+      "sha256": "d0dc67c64d2305eb9ec6ed0442a07041874e00ab6377fff3e077b084fa2c606c"
+    },
+    "cadcraft-nightly.ico": {
+      "description": "16, 24, 32, 48, 64, 128 and 256 px entries, the Windows executable and window icon of a nightly build",
+      "sha256": "987fd1e9c8278db6c4ec34ca9696fbd6e9386384f586bd99b6c96142c13657f7"
+    },
+    "cadcraft-nightly.icns": {
+      "description": "macOS bundle icon on Apple's grid (824 px mark on a 1024 canvas), CFBundleIconFile cadcraft-nightly",
+      "sha256": "a956bf05af52beda04f0febaea3c09b3fa4a8f9e954aff9950c63b2e020c0ebe"
+    }
+  },
+  "not_done_here": "No badge or letter was added, and the stable cadcraft.* icons are untouched."
+}
