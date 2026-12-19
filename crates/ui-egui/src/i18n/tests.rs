@@ -1050,7 +1050,7 @@ fn live_finnish_switch_preserves_drawing_command_and_saved_choice() {
 fn finnish_dialogs_render_with_stable_ids() {
     for (dialog, heading) in [
         ("dsettings", "Piirtoasetukset"),
-        ("about", "Tietoja CADCraftista"),
+        ("about", "Tietoja: Atelier Blueprint"),
         ("commands", "Komentojen viiteopas"),
         ("layers", "Tasojen ominaisuuksien hallinta"),
         ("qselect", "Pikavalinta"),
