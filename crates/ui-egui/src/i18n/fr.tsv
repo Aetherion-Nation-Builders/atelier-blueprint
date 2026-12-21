@@ -4,6 +4,10 @@
 # UTF-8: context<TAB>English source<TAB>French translation.
 # Empty context = ordinary label; @plural = one|other forms with {n}.
 # Command IDs, typed keywords, technology/product names and user data stay unchanged.
+	Atelier Blueprint keeps these preferences, object snap modes and drafting toggles for your user account and restores them when it starts.	Atelier Blueprint garde ces préférences, ces modes d'accrochage et ces aides au dessin pour votre compte, et les remet en place à chaque lancement.
+	Aliases are saved in your Atelier Blueprint profile and survive restarts.	Les alias restent enregistrés dans votre profil Atelier Blueprint, même après un redémarrage.
+	Check for updates when Atelier Blueprint starts	Vérifier les mises à jour au lancement d'Atelier Blueprint
+	Turned off, Atelier Blueprint never offers an update on its own; Help ▸ Check for Updates… still looks.	Si cette option est désactivée, Atelier Blueprint ne propose jamais de mise à jour de sa propre initiative ; Aide ▸ Rechercher des mises à jour… continue de vérifier.
 	  Cancel  	  Annuler  
 	  OK  	  OK  
 	 or [	 ou [
@@ -1081,7 +1085,6 @@
 	Add…	Ajouter…
 	Alias	Alias
 	Alias file: {file}	Fichier d'alias : {file}
-	Aliases are saved in your CADCraft profile and survive restarts.	Les alias sont enregistrés dans votre profil CADCraft et sont conservés après un redémarrage.
 	Align Multileaders	Aligner les repères multiples
 	All Annotation Objects	Tous les objets annotatifs
 	All Scales	Toutes les échelles
@@ -1143,7 +1146,6 @@
 	Bring Above Objects	Mettre au-dessus des objets
 	Bring Annotations to Front	Mettre les annotations au premier plan
 	Bulleted list	Liste à puces
-	CADCraft keeps these preferences, object snap modes and drafting toggles for your user account and restores them when it starts.	CADCraft conserve ces préférences, les modes d'accrochage aux objets et les aides au dessin pour votre compte utilisateur, et les rétablit au démarrage.
 	Calibrate 3D Mouse	Calibrer la souris 3D
 	Center mark size	Taille de la marque de centre
 	Centered	Centré
@@ -1151,7 +1153,6 @@
 	Change Properties	Modifier les propriétés
 	Changed: {n}	Modifiés : {n}
 	Changes apply at once and are kept for next time.	Les modifications s'appliquent tout de suite et sont conservées.
-	Check for updates when CADCraft starts	Rechercher des mises à jour au démarrage de CADCraft
 	Choose the command the alias starts.	Choisissez la commande que lance l'alias.
 	Clear Command History	Effacer l'historique des commandes
 	Clear History	Effacer l'historique
@@ -1562,7 +1563,6 @@
 	Track using all polar angle settings	Repérage avec tous les angles polaires
 	Trailing	Zéros de fin
 	Turn on time-sensitive right-click	Activer le clic droit temporisé
-	Turned off, CADCraft never offers an update on its own; Help ▸ Check for Updates… still looks.	Désactivé, CADCraft ne propose jamais de mise à jour de lui-même ; Aide ▸ Rechercher des mises à jour… vérifie toujours.
 	Turned off, a right-click while a command runs does what Right-Click Customization sets for Command mode.	Désactivé, un clic droit pendant une commande fait ce que la Personnalisation du clic droit définit pour le mode commande.
 	Type an alias name.	Saisissez un nom d'alias.
 	UCS	SCU
