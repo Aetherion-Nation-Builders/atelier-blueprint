@@ -116,7 +116,7 @@ jobs:
       - name: actionlint
         run: |
           bash <(curl -sSfL https://raw.githubusercontent.com/rhysd/actionlint/v1.7.7/scripts/download-actionlint.bash) 1.7.7
-          ./actionlint -color=never > actionlint.log 2>&1 && echo clean || {
+          ./actionlint > actionlint.log 2>&1 && echo clean || {
             head -20 actionlint.log | while read -r line; do echo "::error title=actionlint::${line:0:900}"; done
             exit 1
           }
@@ -130,8 +130,13 @@ jobs:
           chmod +x "$dir/gh-actions-lock"
           (cd "$dir" && gh extension install .)
           rm -f actionlint actionlint.log .github/workflows/zz-verify-sync.yml
+          if gh actions-lock --verify > lockverify.log 2>&1; then echo "actions.lock verifies"; else
+            head -20 lockverify.log | while read -r line; do echo "::error title=actions-lock verify::${line:0:900}"; done
+          fi
+          rm -f lockverify.log
           gh actions-lock 2>&1 | tail -20
-          git diff --stat -- .github/workflows/actions.lock
+          git status --short | while read -r line; do echo "::warning title=changed by gh actions-lock::${line}"; done
+          git diff -- .github/workflows/release.yml | head -c 1800 | tr '\n' ' ' | fold -w 900 | while read -r c; do echo "::warning title=release.yml diff::${c}"; done
           gzip -9c .github/workflows/actions.lock | base64 -w0 | fold -w 900 | nl -ba | while read -r n chunk; do
             echo "::warning title=actions.lock part $n::${chunk}"
           done
