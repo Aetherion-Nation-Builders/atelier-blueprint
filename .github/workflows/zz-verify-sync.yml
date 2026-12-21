@@ -116,10 +116,10 @@ jobs:
       - name: actionlint
         run: |
           bash <(curl -sSfL https://raw.githubusercontent.com/rhysd/actionlint/v1.7.7/scripts/download-actionlint.bash) 1.7.7
-          ./actionlint > actionlint.log 2>&1 && echo clean || {
+          if ./actionlint > actionlint.log 2>&1; then echo clean; else
             head -20 actionlint.log | while read -r line; do echo "::error title=actionlint::${line:0:900}"; done
             exit 1
-          }
+          fi
       - name: Regenerate actions.lock
         if: ${{ !cancelled() }}
         run: |
@@ -130,7 +130,7 @@ jobs:
           chmod +x "$dir/gh-actions-lock"
           (cd "$dir" && gh extension install .)
           rm -f actionlint actionlint.log .github/workflows/zz-verify-sync.yml
-          if gh actions-lock --verify > lockverify.log 2>&1; then echo "actions.lock verifies"; else
+          if gh actions-lock --verify > lockverify.log 2>&1; then echo "::notice title=actions-lock::verifies"; else
             head -20 lockverify.log | while read -r line; do echo "::error title=actions-lock verify::${line:0:900}"; done
           fi
           rm -f lockverify.log
